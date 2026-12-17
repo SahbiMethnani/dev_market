@@ -13,7 +13,7 @@ export default defineConfig({
   testDir: './e2e',
 
   /* Timeout maximum par test (script) : 4 minutes */
-  timeout: 4 * 60 * 1000,
+  timeout: 60 * 1000,
 
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -42,7 +42,7 @@ export default defineConfig({
 
     /* Chaque instruction (click, fill, goto, ...) est ralentie de 500 ms */
     launchOptions: {
-      slowMo: 500,
+      slowMo: 100,
     },
   },
 
