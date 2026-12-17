@@ -1,25 +1,25 @@
 :root {
   --font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --primary: #0f172a;
-  --primary-hover: #1e293b;
-  --accent: #0d9488;
-  --accent-hover: #0f766e;
-  --accent-soft: rgba(13, 148, 136, 0.1);
-  --bg: #f4f6f9;
-  --bg-pattern: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(13, 148, 136, 0.12), transparent),
-    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(15, 23, 42, 0.04), transparent);
+  --primary: #18181b;
+  --primary-hover: #27272a;
+  --accent: #52525b;
+  --accent-hover: #18181b;
+  --accent-soft: rgba(82, 82, 91, 0.1);
+  --bg: #f4f4f5;
+  --bg-pattern: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(82, 82, 91, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(24, 24, 27, 0.04), transparent);
   --card: #ffffff;
-  --text: #0f172a;
-  --muted: #64748b;
+  --text: #18181b;
+  --muted: #71717a;
   --danger: #dc2626;
   --danger-hover: #b91c1c;
-  --border: #e2e8f0;
+  --border: #e4e4e7;
   --radius-sm: 8px;
   --radius: 14px;
   --radius-lg: 20px;
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
-  --shadow-hover: 0 12px 40px rgba(15, 23, 42, 0.1);
+  --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04);
+  --shadow: 0 4px 24px rgba(24, 24, 27, 0.06);
+  --shadow-hover: 0 12px 40px rgba(24, 24, 27, 0.1);
   --nav-h: 64px;
   --container: 1120px;
   --transition: 0.2s ease;
@@ -277,7 +277,7 @@ a:hover {
 .project:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-hover);
-  border-color: rgba(13, 148, 136, 0.25);
+  border-color: rgba(82, 82, 91, 0.25);
   text-decoration: none;
 }
 
@@ -287,7 +287,7 @@ a:hover {
   height: 168px;
   object-fit: cover;
   border-radius: 0;
-  background: linear-gradient(145deg, #e2e8f0, #f1f5f9);
+  background: linear-gradient(145deg, #e4e4e7, #f4f4f5);
 }
 
 .project > img,
@@ -364,7 +364,7 @@ a:hover {
   width: 100%;
   max-height: min(420px, 50vh);
   object-fit: contain;
-  background: #f8fafc;
+  background: #fafafa;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   margin-bottom: 8px;
@@ -373,7 +373,7 @@ a:hover {
 .description {
   white-space: pre-wrap;
   line-height: 1.7;
-  color: #334155;
+  color: #27272a;
   margin: 1rem 0 1.5rem;
 }
 
@@ -495,7 +495,7 @@ textarea {
 
 .btn.secondary:hover {
   background: var(--bg);
-  border-color: #cbd5e1;
+  border-color: #d4d4d8;
 }
 
 .btn.danger {
@@ -545,7 +545,7 @@ textarea {
 
 .conv:hover {
   text-decoration: none !important;
-  border-color: rgba(13, 148, 136, 0.3);
+  border-color: rgba(82, 82, 91, 0.3);
   box-shadow: var(--shadow);
 }
 
@@ -591,7 +591,7 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  background: linear-gradient(180deg, #f8fafc 0%, #fff 100%);
+  background: linear-gradient(180deg, #fafafa 0%, #fff 100%);
 }
 
 .bubble {
